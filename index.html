@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Alfonsus Taruc | Web-Slinger Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Web Particle Background Canvas -->
+    <canvas id="web-background"></canvas>
+
+    <!-- Spider HUD Elements -->
+    <div class="spider-hud top-left"></div>
+    <div class="spider-hud top-right"></div>
+    <div class="spider-hud bottom-left"></div>
+    <div class="spider-hud bottom-right"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="spider-logo">
+                    <i class="fas fa-spider"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">JOHN TARUC</span>
+                    <span class="logo-tagline">Your Friendly Neighborhood Developer</span>
+                </div>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="spider-web-ring"></div>
+                <div class="spider-core">
+                    <div class="spider-symbol">
+                        <svg viewBox="0 0 100 100" width="80" height="80">
+                            <path d="M50 10 L60 30 L80 20 L70 40 L95 50 L70 60 L80 80 L60 70 L50 90 L40 70 L20 80 L30 60 L5 50 L30 40 L20 20 L40 30 Z" 
+                                  fill="currentColor" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="web-lines"></div>
+            </div>
+            <h1 class="hero-title web-swing" data-text="JOHN ALFONSUS TARUC">JOHN ALFONSUS TARUC</h1>
+            <p class="hero-subtitle spider-typewriter">With Great Power Comes Great Responsibility</p>
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">Web Shots</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-label">Villains Caught</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Cities Saved</span>
+                </div>
+            </div>
+            <a href="#about" class="cta-button spider-btn">
+                <span>Swing Into Action</span>
+                <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="spider-web">
+                <div class="web-thread"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-decorator spider-icon"><i class="fas fa-user-ninja"></i></span> ABOUT ME
+            </h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame spider-frame">
+                        <div class="frame-corner tl"></div>
+                        <div class="frame-corner tr"></div>
+                        <div class="frame-corner bl"></div>
+                        <div class="frame-corner br"></div>
+                        <img src="IMG_2812.jpg" alt="John Alfonsus Taruc" class="profile-image" id="profile-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="image-placeholder spider-placeholder" style="display: none;">
+                            <i class="fas fa-mask"></i>
+                        </div>
+                        <div class="image-overlay web-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3 class="about-heading">The Hero Behind the Mask</h3>
+                    <p class="about-text">
+                        I'm not just a developer I'm a problem-solver. By day, I code. By night, I debug the digital universe. 
+                        Like a certain web slinger, I believe anyone can wear the mask and make a difference. From creating sleek 
+                        web applications to battling legacy code, I swing through the tech landscape with precision and style.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-spider"></i>
+                            <span>Agile Problem Solving</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Web Mastery</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security-First Approach</span>
+                        </div>
+                    </div>
+                    <div class="about-signature">
+                        <div class="spider-signature">JOHN ALFONSUS TARUC</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-decorator spider-icon"><i class="fas fa-crosshairs"></i></span> ARSENAL
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fab fa-js"></i> Web Technologies
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item" data-level="95">
+                            <span class="skill-name">HTML5 / CSS3</span>
+                            <div class="skill-bar"><div class="skill-progress web-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="90">
+                            <span class="skill-name">JavaScript / TypeScript</span>
+                            <div class="skill-bar"><div class="skill-progress web-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <span class="skill-name">React / Vue.js</span>
+                            <div class="skill-bar"><div class="skill-progress web-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <span class="skill-name">Node.js / Express</span>
+                            <div class="skill-bar"><div class="skill-progress web-progress"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-network-wired"></i> Spider-Skills
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item" data-level="92">
+                            <span class="skill-name">Spider-Sense (Debugging)</span>
+                            <div class="skill-bar"><div class="skill-progress spider-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="88">
+                            <span class="skill-name">Web-Slinging (APIs)</span>
+                            <div class="skill-bar"><div class="skill-progress spider-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="90">
+                            <span class="skill-name">Wall-Crawling (CSS)</span>
+                            <div class="skill-bar"><div class="skill-progress spider-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <span class="skill-name">Heroic Responsiveness</span>
+                            <div class="skill-bar"><div class="skill-progress spider-progress"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i> Gadgets & Tools
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item" data-level="93">
+                            <span class="skill-name">Git / GitHub</span>
+                            <div class="skill-bar"><div class="skill-progress tech-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="87">
+                            <span class="skill-name">Docker / DevOps</span>
+                            <div class="skill-bar"><div class="skill-progress tech-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="82">
+                            <span class="skill-name">AWS / Cloud</span>
+                            <div class="skill-bar"><div class="skill-progress tech-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="88">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar"><div class="skill-progress tech-progress"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-decorator spider-icon"><i class="fas fa-fingerprint"></i></span) MISSIONS
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image web-gradient">
+                        <div class="project-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Daily Bugle Website</h3>
+                        <p class="project-desc">A modern news platform with real-time updates and responsive design.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="app">
+                    <div class="project-image app-gradient">
+                        <div class="project-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Spider-Tracker App</h3>
+                        <p class="project-desc">Crime mapping and tracking application inspired by Spider-Man's spider-sense.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Redux</span>
+                            <span>Maps API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="ai">
+                    <div class="project-image ai-gradient">
+                        <div class="project-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Web-Sense AI</h3>
+                        <p class="project-desc">Predictive analytics engine that detects anomalies before they happen.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>ML</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="game">
+                    <div class="project-image game-gradient">
+                        <div class="project-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Web-Slinging 3D</h3>
+                        <p class="project-desc">Browser-based game featuring realistic web-swinging mechanics.</p>
+                        <div class="project-tech">
+                            <span>Three.js</span>
+                            <span>WebGL</span>
+                            <span>GLSL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="security">
+                    <div class="project-image security-gradient">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Spidey-Secure</h3>
+                        <p class="project-desc">Enterprise security system with real-time threat detection.</p>
+                        <div class="project-tech">
+                            <span>Cybersecurity</span>
+                            <span>WAF</span>
+                            <span>SIEM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="design">
+                    <div class="project-image design-gradient">
+                        <div class="project-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Web-Design System</h3>
+                        <p class="project-desc">Comprehensive design system for building consistent UIs at scale.</p>
+                        <div class="project-tech">
+                            <span>Figma</span>
+                            <span>Storybook</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-decorator spider-icon"><i class="fas fa-envelope-open-text"></i></span> SEND A MESSAGE
+            </h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Let's Team Up</h3>
+                    <p class="contact-text">
+                        Need a hero for your next project? Whether it's a web app, mobile app, or full-stack system, 
+                        I'm here to help. Let's swing into action together and build something amazing!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div class="method-details">
+                                <span class="method-label">Email</span>
+                                <a href="mailto:johnalfonsostaruc@smcbi.edu.ph">johnalfonsostaruc@smcbi.edu.ph</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div class="method-details">
+                                <span class="method-label">Phone</span>
+                                <a href="tel:+639123456789">+63 9153273989</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="method-details">
+                                <span class="method-label">Location</span>
+                                <span>Publacion uno ilangilang street, Bansalan davao del sur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Your Name</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email Address</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" required>
+                        <label for="subject">Subject</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn spider-submit">
+                        <span>Send Web Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-spider"></i>
+                <span>SPIDER-DEV</span>
+            </div>
+            <p class="footer-text">
+                © 2024 John Alfonsus Taruc. All rights reserved.<br>
+                Web-slinging code one project at a time.
+            </p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
